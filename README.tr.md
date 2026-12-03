@@ -10,11 +10,11 @@
 <p align="center"><strong>İndirmek için tıkla:</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_x64_en-US.msi"><img src="docs/img/dl-windows.svg" height="44" alt="İndir: Windows"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_x64_en-US.msi"><img src="docs/img/dl-windows.svg" height="44" alt="İndir: Windows"></a>
   <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_aarch64.dmg"><img src="docs/img/dl-mac-arm.svg" height="44" alt="İndir: macOS Apple silicon"></a>
   <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_x64.dmg"><img src="docs/img/dl-mac-intel.svg" height="44" alt="İndir: macOS Intel"></a>
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_amd64.AppImage"><img src="docs/img/dl-linux-appimage.svg" height="44" alt="İndir: Linux AppImage"></a>
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_amd64.deb"><img src="docs/img/dl-linux-deb.svg" height="44" alt="İndir: Linux .deb"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_amd64.AppImage"><img src="docs/img/dl-linux-appimage.svg" height="44" alt="İndir: Linux AppImage"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_amd64.deb"><img src="docs/img/dl-linux-deb.svg" height="44" alt="İndir: Linux .deb"></a>
 </p>
 
 <p align="center">
@@ -64,6 +64,18 @@ irm https://raw.githubusercontent.com/Mohamedattiadev/igrek/main/scripts/install
 
 Sonra `igrek` yaz ve http://localhost:7777 adresini aç. [Claude Code](https://docs.claude.com/en/docs/claude-code) da gerekir.
 
+## Claude Code'u terminalde mi kullanıyorsun?
+
+Igrek'in eklentisi proje hafızasını, dersleri ve Igrek'in araçlarını Igrek dışında açılan Claude Code'a da getirir.
+Igrek açıkken şunları çalıştır:
+
+```bash
+claude plugin marketplace add Mohamedattiadev/igrek
+claude plugin install igrek@igrek
+```
+
+Bir dosyanın neden değiştiğini görmek için Claude Code'da `/igrek:why <dosya>` yaz.
+
 ## Sana ne sağlar
 
 - **Dosyanın neden değiştiğini gösterir.** Değişen her dosyada, arkasındaki mesajı gösteren bir Neden? düğmesi var.
@@ -91,10 +103,13 @@ Güncellemek için yeniden çalıştır. Her şey bilgisayarında şifrelenir; h
 
 **Verilerim nerede?** Bilgisayarında, `~/.igrek` içinde.
 
-**Nasıl güncellerim?** Yeni sürüm çıkınca uygulama sorar. Komutla kurduysan komutu yeniden çalıştır.
+**Nasıl güncellerim?** Yeni sürüm çıkınca uygulama sorar. Komutla kurduysan komutu yeniden çalıştır, sonra
+`igrek`'i durdurup (Ctrl+C) yeniden başlat: açık olan eski sürümle çalışmaya devam eder.
 
 **Nasıl kaldırırım?** Uygulamayı kaldır, sonra `~/.igrek` (verin) ve `~/.local/share/igrek-runtime` klasörlerini sil
-(Windows: `%LOCALAPPDATA%\igrek-runtime`).
+(Windows: `%LOCALAPPDATA%\igrek-runtime`). Komutla kurduysan çalışma ortamı klasörü yerine `~/.local/share/igrek-app`
+ve `~/.local/bin/igrek`'i sil (Windows: `%LOCALAPPDATA%\igrek-app` ve `%LOCALAPPDATA%\igrek-bin`). Komut, Bun yoksa
+onu da `~/.bun` içine kurdu; başka bir şey kullanmıyorsa onu da silebilirsin.
 
 **Yardım mı lazım?** [SUPPORT.md](SUPPORT.md) dosyasına bak. Güvenlik sorunları: [SECURITY.md](SECURITY.md).
 

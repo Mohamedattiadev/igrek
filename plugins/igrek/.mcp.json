@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "igrek": {
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/mcp.sh"]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Igrek contains material adapted from other projects. Each stays under its own license.
+
+NVIDIA SkillSpector
+  https://github.com/NVIDIA/SkillSpector, commit 6fbea4d5f2500435ae0cd66ee9ca794d89afe927
+  Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+  Apache License 2.0, full text in docs/licenses/Apache-2.0.txt
+  Used in: packages/core/src/malware-lines.ts, the rules marked (S).
+  Changed: rewritten from Python and YARA to JavaScript, narrowed to what one line of text can prove,
+  bounded for long lines, and extended with Turkish.

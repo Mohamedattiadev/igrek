@@ -880,9 +880,13 @@ pre .copy:hover {
   padding-top: 8px;
   border-top: 1px solid var(--border);
 }
-.doc h3 {
+.doc h3,
+.doc h2.sub {
   font-size: 18px;
+  letter-spacing: normal;
   margin: 28px 0 8px;
+  padding-top: 0;
+  border-top: 0;
 }
 .doc p,
 .doc li {
@@ -1089,6 +1093,11 @@ footer a {
 .crumbs a {
   color: var(--muted);
 }
+/* The page's plain Markdown copy, for people who paste the page into an AI. */
+.crumbs .md {
+  float: right;
+  font-size: 13px;
+}
 .pager {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1141,7 +1150,7 @@ footer a {
   display: block;
   padding: 3px 0;
 }
-.docs-home .card h3 {
+.docs-home .card h2.sub {
   margin-bottom: 10px;
 }
 
@@ -1154,7 +1163,7 @@ footer a {
   background: var(--accent-soft);
   color: var(--accent);
 }
-.roadmap h3 .badge {
+.roadmap h2 .badge {
   margin-left: 8px;
   vertical-align: middle;
 }
@@ -2117,6 +2126,29 @@ footer a {
   height: 4px;
   border-radius: 4px;
   background: linear-gradient(90deg, var(--a-accent) calc(var(--p) * 1%), var(--a-muted) 0);
+}
+/* Accounts and limits on the home page: one bar per login, and where the next task goes. */
+.accts .limit {
+  margin: 0;
+}
+.accts .limit + .limit {
+  margin-top: 10px;
+}
+.accts .limit b {
+  width: 64px;
+  font-weight: 600;
+  color: var(--a-fg);
+}
+.accts .limit i {
+  flex: 1;
+}
+.anext {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--a-accent);
 }
 .egrid {
   display: grid;

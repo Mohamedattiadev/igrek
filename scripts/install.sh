@@ -16,8 +16,15 @@ fail() { say "Igrek install: $*" >&2; exit 1; }
 
 command -v tar >/dev/null 2>&1 || fail "tar is needed. Install it with your package manager and run this again."
 command -v curl >/dev/null 2>&1 || fail "curl is needed. Install it with your package manager and run this again."
+# Igrek starts without git, so this is only a note at the end, not a stop: but projects' history,
+# copies for Board cards and the Claude Code plugin all need it, and nothing else would say so.
+GIT_MISSING=""
+command -v git >/dev/null 2>&1 || GIT_MISSING=1
 
 if ! command -v bun >/dev/null 2>&1 && [ ! -x "$HOME/.bun/bin/bun" ]; then
+  # Bun's own installer unpacks a zip and stops with its own short error when unzip is missing,
+  # which does not say that Igrek's install stopped too or how to go on. Only needed when Bun is missing.
+  command -v unzip >/dev/null 2>&1 || fail "unzip is needed to install Bun. Install it with your package manager (for example: sudo apt install unzip) and run this again."
   say "Installing Bun (bun.sh)..."
   curl -fsSL https://bun.sh/install | bash
 fi
@@ -57,3 +64,7 @@ say "Igrek is installed. Start it with:  igrek"
 say "Then open http://localhost:7777 (Settings > Igrek as an app gives it a window of its own)."
 case ":$PATH:" in *":$BIN:"*) ;; *) say "Note: add $BIN to your PATH, or run $BIN/igrek." ;; esac
 say "You also need Claude Code: https://docs.claude.com/en/docs/claude-code (run 'claude' once to log in)."
+if [ -n "$GIT_MISSING" ]; then
+  say "Note: git is not installed. Igrek and the Claude Code plugin need it; install it with your package manager"
+  say "(for example: sudo apt install git), then start igrek."
+fi

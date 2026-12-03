@@ -1,0 +1,33 @@
+# Igrek
+
+> Igrek, zaten kullandığın ajanların yanında çalışan bir masaüstü uygulaması. Tüm projelerinin sohbetlerini listeler, hangi isteğin hangi dosyayı değiştirdiğini gösterir ve kayıtlı sırlarını mesaj gönderilmeden önce yer tutucuyla değiştirir.
+
+Kodun Claude'a ya da Codex'e, Igrek olmadan nasıl gidiyorsa öyle, kendi aboneliğinle gider. Bize hiçbir şey gelmez: hesap yok, telemetri yok, bizim bir sunucumuz yok. Igrek'in bağlandığı her adres Ayarlar'da listelenir.
+
+## Belgeler
+
+- [Kurulum](https://mohamedattiadev.github.io/igrek/tr/docs/install/index.md): Bilgisayarına uygun paketi son sürümden indir: Windows için .msi, macOS için .dmg (Apple işlemci için aarch64, Intel için x64), Linux için AppImage ya da .deb.
+- [İlk açılış](https://mohamedattiadev.github.io/igrek/tr/docs/first/index.md): Dilini seç, kod yazıp yazmadığını söyle, sonra proje klasörlerini ekle: tek bir proje ya da birkaç proje içeren bir klasör.
+- [İşe başlamak](https://mohamedattiadev.github.io/igrek/tr/docs/start/index.md): Başlangıç yeri ana sayfadaki Ne yapmak istiyorsun? kutusu.
+- [Sohbetler](https://mohamedattiadev.github.io/igrek/tr/docs/chats/index.md): Kutuda her mesajın ihtiyacı olanlar var: yazı, resim ve uzmanlar.
+- [Neden?](https://mohamedattiadev.github.io/igrek/tr/docs/why/index.md): Değişen her dosyanın bir Neden? düğmesi var: değişikliğe yol açan istek, ait olduğu plan adımı ve aynı turda sorulan uzman.
+- [Sağlık ve Düzelt](https://mohamedattiadev.github.io/igrek/tr/docs/health/index.md): Sağlık sekmesi mimariyi, güvenliği, testleri, belgeleri, bağımlılıkları ve daha fazlasını puanlar, neyin iyileşeceğini listeler.
+- [Uzmanlar](https://mohamedattiadev.github.io/igrek/tr/docs/experts/index.md): Güvenlikten veritabanına, üründen finansa otuz kadar uzman; her biri alanının standartları ve sayılarıyla.
+- [Hafıza](https://mohamedattiadev.github.io/igrek/tr/docs/memory/index.md): Kararlar, kurallar ve hatalar proje başına saklanır ve her sohbetin başında AI'ın önüne konur.
+- [Tarayıcı eklentisi](https://mohamedattiadev.github.io/igrek/tr/docs/extension/index.md): Chrome, Brave ve Edge için.
+- [Gizlilik](https://mohamedattiadev.github.io/igrek/tr/docs/privacy/index.md): Her şey senin bilgisayarında çalışır.
+- [Tehdit modeli](https://mohamedattiadev.github.io/igrek/tr/docs/threat-model/index.md): Igrek bilgisayarlarında çalışırken ve bir takım hub'ı onları birleştirirken kim neyi görür.
+- [Takım](https://mohamedattiadev.github.io/igrek/tr/docs/team/index.md): İsteğe bağlı bir hub, senin kurduğun bir sunucuda, seçtiğin projeleri uçtan uca şifreli paylaşır.
+- [Hub kurulumu](https://mohamedattiadev.github.io/igrek/tr/docs/hub/index.md): Hub, takımının üzerinden bağlandığı küçük sunucudur.
+- [Başka bilgisayara taşıma](https://mohamedattiadev.github.io/igrek/tr/docs/move/index.md): Ayarlar, Başka bilgisayara taşı: şifreyle kilitli tek bir dosya Igrek'in tuttuğu her şeyi taşır.
+- [Güncelleme ve kaldırma](https://mohamedattiadev.github.io/igrek/tr/docs/update/index.md): Masaüstü uygulaması açılırken ve günde bir kez yeni sürüme bakar, sen onaylayınca kurar.
+
+## İndir
+
+- [Linux, macOS ve Windows kurulum dosyaları](https://github.com/Mohamedattiadev/igrek/releases/latest)
+
+## Gizlilik ve lisans
+
+- [Gizlilik politikası](https://mohamedattiadev.github.io/igrek/tr/privacy/)
+- [Kullanım koşulları](https://mohamedattiadev.github.io/igrek/tr/terms/)
+- [Igrek Use License: kullanmak ücretsiz; satmak ya da yeniden dağıtmak yazılı izne bağlı](https://github.com/Mohamedattiadev/igrek/blob/main/LICENSE)

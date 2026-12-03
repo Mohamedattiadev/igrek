@@ -1,0 +1,33 @@
+# Igrek
+
+> Igrek is a desktop app that runs next to the agents you already use. It lists the chats of all your projects, shows which request changed which file, and replaces your saved secrets with placeholders before a message is sent.
+
+Your code goes to Claude or Codex the same way it does without Igrek, through your own subscription. Nothing is sent to us: there is no account, no telemetry and no server of ours. Settings lists every address Igrek connects to.
+
+## Docs
+
+- [Install](https://mohamedattiadev.github.io/igrek/docs/install/index.md): Download the package for your computer from the latest release: .msi for Windows, .dmg for macOS (aarch64 for Apple silicon, x64 for Intel), an AppImage or .deb for Linux.
+- [First start](https://mohamedattiadev.github.io/igrek/docs/first/index.md): Pick your language, say whether you write code, then add your project folders: one project, or a folder that holds several.
+- [Start a task](https://mohamedattiadev.github.io/igrek/docs/start/index.md): The What do you want to do? box on the home page is the place to start.
+- [Chats](https://mohamedattiadev.github.io/igrek/docs/chats/index.md): The box has what each message needs: text, pictures and experts.
+- [Why?](https://mohamedattiadev.github.io/igrek/docs/why/index.md): Every changed file has a Why? button: the request that led to the change, the plan step it belongs to and the expert asked in the same turn.
+- [Health and Fix](https://mohamedattiadev.github.io/igrek/docs/health/index.md): The Health tab scores architecture, security, tests, documentation, dependencies and more, and lists what to improve.
+- [Experts](https://mohamedattiadev.github.io/igrek/docs/experts/index.md): About thirty experts, from security and databases to product and finance, each with its field's standards and numbers.
+- [Memory](https://mohamedattiadev.github.io/igrek/docs/memory/index.md): Decisions, conventions and mistakes are kept per project and put in front of the AI at the start of each chat.
+- [Browser extension](https://mohamedattiadev.github.io/igrek/docs/extension/index.md): For Chrome, Brave and Edge.
+- [Privacy](https://mohamedattiadev.github.io/igrek/docs/privacy/index.md): Everything runs on your computer.
+- [Threat model](https://mohamedattiadev.github.io/igrek/docs/threat-model/index.md): Who can see what when Igrek runs on your computers and a team hub joins them.
+- [Team](https://mohamedattiadev.github.io/igrek/docs/team/index.md): An optional hub, on a server you run, shares the projects you choose end-to-end encrypted.
+- [Hub setup](https://mohamedattiadev.github.io/igrek/docs/hub/index.md): The hub is the small server your team connects through.
+- [Move to another computer](https://mohamedattiadev.github.io/igrek/docs/move/index.md): Settings, Move to another computer: one file, locked with a password, carries everything Igrek keeps.
+- [Update and remove](https://mohamedattiadev.github.io/igrek/docs/update/index.md): The desktop app looks for a new version when it opens and once a day, and installs it after you agree.
+
+## Download
+
+- [Installers for Linux, macOS and Windows](https://github.com/Mohamedattiadev/igrek/releases/latest)
+
+## Privacy and license
+
+- [Privacy policy](https://mohamedattiadev.github.io/igrek/privacy/)
+- [Terms of use](https://mohamedattiadev.github.io/igrek/terms/)
+- [Igrek Use License: free to use; selling or redistributing needs written permission](https://github.com/Mohamedattiadev/igrek/blob/main/LICENSE)

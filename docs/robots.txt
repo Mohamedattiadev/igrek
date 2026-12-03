@@ -12,5 +12,8 @@ User-agent: anthropic-ai
 Disallow: /
 User-agent: Bytespider
 Disallow: /
+# Content-Signal (contentsignals.org) says the same thing in a form machines read: search and answering a user's
+# question with the page are fine, training is not. It applies to every crawler not named above.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /

@@ -100,23 +100,27 @@ until docker compose exec -T hub igrek-hub health >/dev/null 2>&1; do
   sleep 1
 done
 
-PASSWORD=""
+ADDRESS="http://127.0.0.1:$PORT"
+[ -z "$DOMAIN" ] || ADDRESS="https://$DOMAIN"
+
+# The first admin gets a connect line instead of a password: one line to paste into Igrek, good for one day
+# and one use (Igrek asks for the admin's own password right away).
+LINE=""
 if [ ! -f .admin-created ]; then
-  PASSWORD="$(openssl rand -base64 18 | tr -d '/+=')"
-  docker compose exec -T -e HUB_PASSWORD="$PASSWORD" hub igrek-hub create-admin "$ADMIN" >/dev/null ||
+  LINE="$(docker compose exec -T hub igrek-hub connect-line "$ADMIN" "$ADDRESS")" ||
     fail "could not create the first admin."
   : >.admin-created
 fi
 
 say ""
-ADDRESS="http://127.0.0.1:$PORT"
-[ -z "$DOMAIN" ] || ADDRESS="https://$DOMAIN"
 say "The hub is running. Address: $ADDRESS"
-if [ -n "$PASSWORD" ]; then
-  say "In Igrek: Team > Sign in with username."
-  say "  Username: $ADMIN"
-  say "  Password: $PASSWORD   (shown once, change it after signing in)"
+if [ -n "$LINE" ]; then
+  say "In Igrek: Team > paste this connect line (works once, for 24 hours; shown only now):"
+  say ""
+  say "$LINE"
+  say ""
 fi
+say "A new connect line later: cd $DIR && docker compose exec hub igrek-hub connect-line $ADMIN $ADDRESS"
 say ""
 say "Backups run every day into the hub's data. Copy the key in $DIR/hub.env somewhere safe, off this"
 say "server: without it no backup can be opened. To keep backups off the server too, add the HUB_S3_ settings."

@@ -1,0 +1,14 @@
+{
+  "name": "igrek",
+  "description": "Igrek's plugins for Claude Code.",
+  "owner": {
+    "name": "mohamedattiadev"
+  },
+  "plugins": [
+    {
+      "name": "igrek",
+      "source": "./plugins/igrek",
+      "description": "Igrek's project memory, lessons and subagent briefs in Claude Code."
+    }
+  ]
+}

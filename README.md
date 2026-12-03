@@ -10,11 +10,11 @@
 <p align="center"><strong>Click to download:</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_x64_en-US.msi"><img src="docs/img/dl-windows.svg" height="44" alt="Download for Windows"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_x64_en-US.msi"><img src="docs/img/dl-windows.svg" height="44" alt="Download for Windows"></a>
   <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_aarch64.dmg"><img src="docs/img/dl-mac-arm.svg" height="44" alt="Download for macOS Apple silicon"></a>
   <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_x64.dmg"><img src="docs/img/dl-mac-intel.svg" height="44" alt="Download for macOS Intel"></a>
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_amd64.AppImage"><img src="docs/img/dl-linux-appimage.svg" height="44" alt="Download for Linux AppImage"></a>
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_amd64.deb"><img src="docs/img/dl-linux-deb.svg" height="44" alt="Download for Linux .deb"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_amd64.AppImage"><img src="docs/img/dl-linux-appimage.svg" height="44" alt="Download for Linux AppImage"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_amd64.deb"><img src="docs/img/dl-linux-deb.svg" height="44" alt="Download for Linux .deb"></a>
 </p>
 
 <p align="center">
@@ -65,6 +65,18 @@ irm https://raw.githubusercontent.com/Mohamedattiadev/igrek/main/scripts/install
 
 Then type `igrek` and open http://localhost:7777. You also need [Claude Code](https://docs.claude.com/en/docs/claude-code).
 
+## Using Claude Code in a terminal?
+
+Igrek's plugin brings the project memory, lessons and Igrek's tools to Claude Code started outside Igrek. Keep Igrek
+running, then:
+
+```bash
+claude plugin marketplace add Mohamedattiadev/igrek
+claude plugin install igrek@igrek
+```
+
+Ask `/igrek:why <file>` in Claude Code to see why a file changed.
+
 ## What it does for you
 
 - **Shows why a file changed.** Each changed file has a Why? button that shows the message behind it.
@@ -77,25 +89,43 @@ Then type `igrek` and open http://localhost:7777. You also need [Claude Code](ht
 Everything runs on your computer. There is no telemetry and no Igrek server. Igrek uses the Claude Code and Codex
 logins you already have. Full list of features: [the docs](https://mohamedattiadev.github.io/igrek/docs/).
 
-## Team hub
+## Team hub (optional)
 
-Teams share work through a small hub on a server of their own. On a server with Docker, with the domain pointing at it:
+You only need this when two or more people work on the same projects. The app works on its own without it.
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/Mohamedattiadev/igrek/main/scripts/install-hub.sh | sh -s -- hub.example.com
-```
+**What it is:** a small server program you run yourself. It joins your team's computers so you see shared projects,
+team chat, the board and each other's sessions. It only passes things along: everything is encrypted on your
+computers first, so the hub cannot read it. Everyone keeps their own Claude or Codex login.
 
-It sets up HTTPS and daily encrypted backups, and prints the first admin's password. Then in Igrek: **Team > Sign in with
-username**. Run it again to update. Everything is encrypted on your computer; the hub cannot read it.
+**How to set it up:**
+
+1. Get a server with Docker (a small VPS is enough) and point a domain at it, for example `hub.example.com`.
+2. On the server, run:
+
+   ```bash
+   curl -fsSL https://raw.githubusercontent.com/Mohamedattiadev/igrek/main/scripts/install-hub.sh | sh -s -- hub.example.com
+   ```
+
+   It sets up HTTPS and daily encrypted backups, and prints a connect line for the first admin. The line works for one
+   day; `igrek-hub connect-line <name> <address>` on the server prints a fresh one.
+3. In Igrek, open **Team > I have a connect line**, paste it and choose your own password. Invite your teammates from
+   the Team page: each one gets their own connect line.
+
+Run the same command again to update the hub; its data and keys are kept. Keep `hub.env` somewhere safe: without its
+key no backup can be opened.
 
 ## Questions
 
 **Where is my data?** On your computer, in `~/.igrek`.
 
-**How do I update?** The app asks when a new version is out. If you used the command, run it again.
+**How do I update?** The app asks when a new version is out. If you used the command, run it again, then stop
+`igrek` (Ctrl+C) and start it again: the one already running keeps the old version.
 
 **How do I remove it?** Uninstall the app, then delete `~/.igrek` (your data) and `~/.local/share/igrek-runtime`
-(Windows: `%LOCALAPPDATA%\igrek-runtime`).
+(Windows: `%LOCALAPPDATA%\igrek-runtime`). If you used the command, delete `~/.local/share/igrek-app` and
+`~/.local/bin/igrek` instead of the runtime folder (Windows: `%LOCALAPPDATA%\igrek-app` and
+`%LOCALAPPDATA%\igrek-bin`). The command also installed Bun in `~/.bun` if it was missing; delete that too if
+nothing else uses it.
 
 **Need help?** See [SUPPORT.md](SUPPORT.md). Security problems: [SECURITY.md](SECURITY.md).
 
