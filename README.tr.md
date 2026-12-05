@@ -10,11 +10,11 @@
 <p align="center"><strong>İndirmek için tıkla:</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_x64_en-US.msi"><img src="docs/img/dl-windows.svg" height="44" alt="İndir: Windows"></a>
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_aarch64.dmg"><img src="docs/img/dl-mac-arm.svg" height="44" alt="İndir: macOS Apple silicon"></a>
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.24/Igrek_0.1.24_x64.dmg"><img src="docs/img/dl-mac-intel.svg" height="44" alt="İndir: macOS Intel"></a>
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_amd64.AppImage"><img src="docs/img/dl-linux-appimage.svg" height="44" alt="İndir: Linux AppImage"></a>
-  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.25/Igrek_0.1.25_amd64.deb"><img src="docs/img/dl-linux-deb.svg" height="44" alt="İndir: Linux .deb"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.26/Igrek_0.1.26_x64_en-US.msi"><img src="docs/img/dl-windows.svg" height="44" alt="İndir: Windows"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.26/Igrek_0.1.26_aarch64.dmg"><img src="docs/img/dl-mac-arm.svg" height="44" alt="İndir: macOS Apple silicon"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.26/Igrek_0.1.26_x64.dmg"><img src="docs/img/dl-mac-intel.svg" height="44" alt="İndir: macOS Intel"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.26/Igrek_0.1.26_amd64.AppImage"><img src="docs/img/dl-linux-appimage.svg" height="44" alt="İndir: Linux AppImage"></a>
+  <a href="https://github.com/Mohamedattiadev/igrek/releases/download/v0.1.26/Igrek_0.1.26_amd64.deb"><img src="docs/img/dl-linux-deb.svg" height="44" alt="İndir: Linux .deb"></a>
 </p>
 
 <p align="center">

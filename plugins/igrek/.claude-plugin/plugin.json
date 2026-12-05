@@ -1,7 +1,7 @@
 {
   "name": "igrek",
   "displayName": "Igrek",
-  "version": "0.1.25",
+  "version": "0.1.26",
   "description": "Brings Igrek's project memory, lessons, subagent briefs and change history (/igrek:why <file>) into Claude Code in the terminal. Talks only to the Igrek running on this computer and stays silent when it is not running.",
   "author": {
     "name": "mohamedattiadev"
